@@ -58,8 +58,13 @@ view1.bee.left == view2.bee.left //view1的左边等于view2的左边。
 view1.bee.left >= view2.bee.left //view1的左边大于等于view2的左边。
 view1.bee.width <= view2.bee.width //view1的宽度小于等于view2的宽度。
 view1.bee.width == 100 //view1的宽度=100
+```
 
-view1.bee.left.top == view2.bee.left.top //一次创建多个约束。view1的左边等于view2的左边，view1的上边等于view2的上边。
+同时创建多个约束
+```swift
+view1.bee.width.height == [100, 200] //view1的宽度=100,高度=200
+view1.bee.width.height == 100 //view1的宽度=100,高度=100
+view1.bee.left.top == view2.bee.left.top //view1的左边等于view2的左边，view1的上边等于view2的上边。
 ```
 取得约束
 ```swift
